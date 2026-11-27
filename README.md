@@ -15,6 +15,7 @@
 •˚.🥧 ⸝⸝ NOTES 🍎܀ <br>
 Please don't spam the Ata, it gets confusing for me! <br>
 Type your GitHub User correctly, you can't get added otheriwse! <br>
+<a href="https://github.com/chIoroform" rel="nofollow">@chIoroform</a> made this layout for me, please show him love! <br>
 NO RESPONSE = CHARACTER IS ALREADY TAKEN <br>
     <br>
 ‼🧃🍎 ₊˚ʚ 🌱 ₊˚✧ ﾟ. ⋮ ⌗ 🍏ᵎᵎ ┆⁀➴彡. ݁₊ ᰔ🍀 ──★ ˙🍓 ̟ !!
@@ -24,7 +25,9 @@ NO RESPONSE = CHARACTER IS ALREADY TAKEN <br>
 <img src="https://file.garden/ZlryIogXzRtJW5Bu/Github/nominations.png" width="30%" height="100%"/><br>
 <a href="https://github.com/endless-cycles" rel="nofollow">@endless-cycles</a> is Jumino Town's Majin Sonic [sᴏɴɪᴄ ᴄᴅ 1993] <br>
 <a href="https://github.com/coinsflips" rel="nofollow">@coinsflips</a> is Jumino Town's Chance [ғᴏʀsᴀᴋᴇɴ] <br>
-<a href="https://github.com/tillallareloved" rel="nofollow">@tillallareloved</a> is Jumino Town's Christine Daae [ᴘʜᴀɴᴛᴏᴍ ᴏғ ᴛʜᴇ ᴏᴘᴇʀᴀ] 
+<a href="https://github.com/tillallareloved" rel="nofollow">@tillallareloved</a> is Jumino Town's Christine Daae [ᴘʜᴀɴᴛᴏᴍ ᴏғ ᴛʜᴇ ᴏᴘᴇʀᴀ] <br>
+<a href="https://github.com/UlteriorBrutal" rel="nofollow">@UlteriorBrutal</a> is Jumino Town's Lord X [ᴘᴄ ᴘᴏʀᴛ / sᴏɴɪᴄ.ᴇxᴇ] <br>
+<a href="https://github.com/ultronirl" rel="nofollow">@ultronirl</a> is Jumino Town's Ultron [ᴍᴀʀᴠᴇʟ] <br>
 </p>
 <p align="center">
 <img src="https://file.garden/ZlryIogXzRtJW5Bu/Github/DivBottom.png" width="50%" height="100%"/><br>

@@ -1,4 +1,7 @@
 <p align="center">
+  JUMINOTOWN
+  </p>
+<p align="center">
 <img src="https://file.garden/ZlryIogXzRtJW5Bu/Github/Top1.png" width="50%" height="100%"/><br>
   ˙.🧃 ⸝⸝⸝˚ "Welcome To Jumino Town" . ˚☘️ <br>
 ︶︶︶︶︶︶︶︶︶︶︶︶︶︶︶︶︶︶<br>
@@ -10,7 +13,16 @@
 Please don't spam the Ata, it gets confusing for me! <br>
 Type your GitHub User correctly, you can't get added otheriwse! <br>
 NO RESPONSE = CHARACTER IS ALREADY TAKEN <br>
+    <br>
+‼🧃🍎 ₊˚ʚ 🌱 ₊˚✧ ﾟ. ⋮ ⌗ 🍏ᵎᵎ ┆⁀➴彡. ݁₊ ᰔ🍀 ──★ ˙🍓 ̟ !!
+</p> 
+
+<p align="center">
+<img src="https://file.garden/ZlryIogXzRtJW5Bu/Github/nominations.png" width="30%" height="100%"/><br>
+
 </p>
+
+
 
 <p align="center">
 <img src="https://file.garden/ZlryIogXzRtJW5Bu/Github/Bottom1.png" width="50%" height="100%"/><br>

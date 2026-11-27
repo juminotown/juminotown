@@ -15,7 +15,7 @@
 •˚.🥧 ⸝⸝ NOTES 🍎܀ <br>
 Please don't spam the Ata, it gets confusing for me! <br>
 Type your GitHub User correctly, you can't get added otheriwse! <br>
-<a href="https://github.com/chIoroform" rel="nofollow">@chIoroform</a> made this layout for me, please show him love! <br>
+<a href="https://github.com/chIoroform" rel="nofollow">@chIoroform</a> made ata & this layout, please show him love! <br>
 NO RESPONSE = CHARACTER IS ALREADY TAKEN <br>
     <br>
 ‼🧃🍎 ₊˚ʚ 🌱 ₊˚✧ ﾟ. ⋮ ⌗ 🍏ᵎᵎ ┆⁀➴彡. ݁₊ ᰔ🍀 ──★ ˙🍓 ̟ !!

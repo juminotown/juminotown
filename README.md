@@ -22,7 +22,9 @@ NO RESPONSE = CHARACTER IS ALREADY TAKEN <br>
 
 <p align="center">
 <img src="https://file.garden/ZlryIogXzRtJW5Bu/Github/nominations.png" width="30%" height="100%"/><br>
-
+<a href="https://github.com/endless-cycles" rel="nofollow">@endless-cycles</a> is Jumino Town's Majin Sonic [sᴏɴɪᴄ ᴄᴅ 1993] <br>
+<a href="https://github.com/coinsflips" rel="nofollow">@coinsflips</a> is Jumino Town's Chance [ғᴏʀsᴀᴋᴇɴ] <br>
+<a href="https://github.com/tillallareloved" rel="nofollow">@tillallareloved</a> is Jumino Town's Christine Daae [ᴘʜᴀɴᴛᴏᴍ ᴏғ ᴛʜᴇ ᴏᴘᴇʀᴀ] 
 </p>
 <p align="center">
 <img src="https://file.garden/ZlryIogXzRtJW5Bu/Github/DivBottom.png" width="50%" height="100%"/><br>

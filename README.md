@@ -34,6 +34,8 @@ NO RESPONSE = CHARACTER IS ALREADY TAKEN <br>
 <a href="https://github.com/ultronirl" rel="nofollow">@ultronirl</a> is Jumino Town's Ultron [ᴍᴀʀᴠᴇʟ] <br>
       <br>
 <a href="https://github.com/lacette" rel="nofollow">@lacette</a> is Jumino Town's Mister Fantastic [ᴍᴀʀᴠᴇʟ] <br>
+        <br>
+<a href="https://github.com/mydeiirl" rel="nofollow">@mydeiirl</a> is Jumino Town's Mydei [ʜᴏɴᴋᴀɪ: sᴛᴀʀ ʀᴀɪʟ] <br>
 </p>
 <p align="center">
 <img src="https://file.garden/ZlryIogXzRtJW5Bu/Github/DivBottom.png" width="50%" height="100%"/><br>

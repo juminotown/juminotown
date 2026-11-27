@@ -2,7 +2,7 @@
   JUMINOTOWN
   </p>
 <p align="center">
-<img src="https://file.garden/ZlryIogXzRtJW5Bu/Github/Top1.png" width="50%" height="100%"/><br>
+<img src="https://file.garden/ZlryIogXzRtJW5Bu/Github/DivTop.png" width="50%" height="100%"/><br>
   ˙.🧃 ⸝⸝⸝˚ "Welcome To Jumino Town" . ˚☘️ <br>
 ︶︶︶︶︶︶︶︶︶︶︶︶︶︶︶︶︶︶<br>
   🍎 ⸝⸝⸝•˙┆Nominate yourself and/or others using the  <a href="https://jumino.atabook.org" rel="nofollow">新book</a>┆ּ ֶָ֢.🍏˚ <br> 
@@ -25,5 +25,5 @@ NO RESPONSE = CHARACTER IS ALREADY TAKEN <br>
 
 
 <p align="center">
-<img src="https://file.garden/ZlryIogXzRtJW5Bu/Github/Bottom1.png" width="50%" height="100%"/><br>
+<img src="https://file.garden/ZlryIogXzRtJW5Bu/Github/DivBottom.png" width="50%" height="100%"/><br>
 </p>

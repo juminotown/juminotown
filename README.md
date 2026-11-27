@@ -32,18 +32,20 @@ NO RESPONSE = CHARACTER IS ALREADY TAKEN <br>
 <a href="https://github.com/UlteriorBrutal" rel="nofollow">@UlteriorBrutal</a> is Jumino Town's Lord X [ᴘᴄ ᴘᴏʀᴛ / sᴏɴɪᴄ.ᴇxᴇ] <br>
     <br>
 <a href="https://github.com/ultronirl" rel="nofollow">@ultronirl</a> is Jumino Town's Ultron [ᴍᴀʀᴠᴇʟ] <br>
-      <br>
+    <br>
 <a href="https://github.com/lacette" rel="nofollow">@lacette</a> is Jumino Town's Mister Fantastic [ᴍᴀʀᴠᴇʟ] <br>
-        <br>
+    <br>
 <a href="https://github.com/mydeiirl" rel="nofollow">@mydeiirl</a> is Jumino Town's Mydei [ʜᴏɴᴋᴀɪ: sᴛᴀʀ ʀᴀɪʟ] <br>
-          <br>
+    <br>
 <a href="https://github.com/god-of-stories" rel="nofollow">@god-of-stories</a> is Jumino Town's Loki Laufeyson [ᴍᴀʀᴠᴇʟ] <br>
-            <br>
+    <br>
 <a href="https://github.com/sea-shantyyy" rel="nofollow">@sea-shantyyy</a> is Jumino Town's Shedletsky/Telamon [ғᴏʀsᴀᴋᴇɴ] <br>
-              <br>
+    <br>
 <a href="https://github.com/Lilwaynxz" rel="nofollow">@Lilwaynxz</a> is Jumino Town's Steve Rogers [ᴍᴀʀᴠᴇʟ] <br>
-                <br>
+    <br>
 <a href="https://github.com/antoneIIi" rel="nofollow">@antoneIIi</a> is Jumino Town's Kimi Antonelli [ғᴏʀᴍᴜʟᴀ 1] <br>
+    <br>
+<a href="https://github.com/Cakeholecaller" rel="nofollow">@Cakeholecaller</a> is Jumino Town's Mr. Wpnz [sᴍɢ4] <br>
 </p>
 <p align="center">
 <img src="https://file.garden/ZlryIogXzRtJW5Bu/Github/DivBottom.png" width="50%" height="100%"/><br>

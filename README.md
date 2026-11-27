@@ -21,9 +21,11 @@ NO RESPONSE = CHARACTER IS ALREADY TAKEN <br>
 <img src="https://file.garden/ZlryIogXzRtJW5Bu/Github/nominations.png" width="30%" height="100%"/><br>
 
 </p>
-
+<p align="center">
+<img src="https://file.garden/ZlryIogXzRtJW5Bu/Github/DivBottom.png" width="50%" height="100%"/><br>
+</p>
 
 
 <p align="center">
-<img src="https://file.garden/ZlryIogXzRtJW5Bu/Github/DivBottom.png" width="50%" height="100%"/><br>
+<img src="https://64.media.tumblr.com/d5849af670bbdc25fea570a92ee50b4b/f71abaa2dda21587-0f/s250x400/a05b385d74ed3d757f3e78e25419c4872f866621.gifv" width="10%" height="100%"/> <img src="https://64.media.tumblr.com/ce3fa96f57b3c56e57b8c43fd92f0f59/f71abaa2dda21587-fd/s250x400/6f120db435c859020922ea62a0ea9f684047b487.pnj" width="10%" height="100%"/> <img src="https://64.media.tumblr.com/e198962c8d07c2327d262e7a4ad7e534/f71abaa2dda21587-06/s250x400/c9981dbefa0c03dd420aadcb35dfc7298a04baba.pnj" width="10%" height="100%"/> <img src="https://64.media.tumblr.com/0d2b4a8e0e008752282d4072afd93149/f71abaa2dda21587-ad/s250x400/a4e695bc30e9a96128f6dcab22fa51afaae4be00.gifv" width="10%" height="100%"/> <img src="https://64.media.tumblr.com/3371aa706d23f68717d9be88dca2e349/f71abaa2dda21587-f0/s250x400/0b32d4d4b61baf36c8f997f75a21e55e3294c838.gifv" width="10%" height="100%"/>
 </p>

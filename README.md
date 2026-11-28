@@ -68,6 +68,20 @@ NO RESPONSE = CHARACTER IS ALREADY TAKEN <br>
 <a href="https://github.com/literallyharkness" rel="nofollow">@literallyharkness</a> is Jumino Town's Agatha Harkness [ᴍᴀʀᴠᴇʟ] <br>
     <br>
 <a href="https://github.com/tamonsbside" rel="nofollow">@tamonsbside</a> is Jumino Town's Alexis Ness [ʙʟᴜᴇ ʟᴏᴄᴋ] <br>
+    <br>
+<a href="https://github.com/IR0NSTR4NG3" rel="nofollow">@IR0NSTR4NG3</a> is Jumino Town's Nightcrawler [ᴍᴀʀᴠᴇʟ] <br>
+    <br>
+<a href="https://github.com/theresonatingpulse" rel="nofollow">@theresonatingpulse</a> is Jumino Town's Cooler Boombox [ᴘʜɪɢʜᴛɪɴɢ] <br>
+    <br>
+<a href="https://github.com/reflectivesea" rel="nofollow">@reflectivesea</a> is Jumino Town's Padparadscha  [ʜᴏᴜsᴇᴋɪ ɴᴏ ᴋᴜɴɪ] <br>
+    <br>
+<a href="https://github.com/aeszz" rel="nofollow">@aeszz</a> is Jumino Town's Clark Kent  [ᴅᴄ] <br>
+    <br>
+<a href="https://github.com/FORENSIC-AUTOPSY" rel="nofollow">@FORENSIC-AUTOPSY</a> is Jumino Town's Boothill  [ʜᴏɴᴋᴀɪ: sᴛᴀʀ ʀᴀɪʟ] <br>
+    <br>
+<a href="https://github.com/dessert-kitty" rel="nofollow">@dessert-kitty</a> is Jumino Town's Azurewrath  [ғᴏʀsᴀᴋᴇɴ] <br>
+    <br>
+<a href="https://github.com/Cakehole-Cupcake" rel="nofollow">@Cakehole-Cupcake</a> is Jumino Town's Mr. Puzzles [sᴍɢ4] <br>
 </p>
 <p align="center">
 <img src="https://file.garden/ZlryIogXzRtJW5Bu/Github/DivBottom.png" width="50%" height="100%"/><br>

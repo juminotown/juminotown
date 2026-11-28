@@ -48,6 +48,26 @@ NO RESPONSE = CHARACTER IS ALREADY TAKEN <br>
 <a href="https://github.com/Cakeholecaller" rel="nofollow">@Cakeholecaller</a> is Jumino Town's Mr. Wpnz [sᴍɢ4] <br>
     <br>
 <a href="https://github.com/webbedinrot" rel="nofollow">@webbedinrot</a> is Jumino Town's Tony Stark [ᴍᴀʀᴠᴇʟ] <br>
+    <br>
+<a href="https://github.com/mydigitalescape" rel="nofollow">@mydigitalescape</a> is Jumino Town's Romeo Montague [ʀᴏᴍᴇᴏ ᴀɴᴅ ᴊᴜʟɪᴇᴛ] <br>
+    <br>
+<a href="https://github.com/2099s" rel="nofollow">@2099s</a> is Jumino Town's Miguel O'Hara [ᴍᴀʀᴠᴇʟ] <br>
+    <br>
+<a href="https://github.com/70smusic" rel="nofollow">@70smusic</a> is Jumino Town's James Rhodes [ᴍᴀʀᴠᴇʟ] <br>
+    <br>
+<a href="https://github.com/MYBRIGHTESTST4R" rel="nofollow">@MYBRIGHTESTST4R</a> is Jumino Town's Haebeom Kwon [ᴏᴜʀ sᴜɴɴʏ ᴅᴀʏs] <br>
+    <br>
+<a href="https://github.com/effietrinket" rel="nofollow">@effietrinket</a> is Jumino Town's Effie Trinket [ᴛʜᴇ ʜᴜɴɢᴇʀ ɢᴀᴍᴇs] <br>
+    <br>
+<a href="https://github.com/laufeysson" rel="nofollow">@laufeysson</a> is Jumino Town's Lady Loki [ᴍᴀʀᴠᴇʟ] <br>
+    <br>
+<a href="https://github.com/meichuu" rel="nofollow">@meichuu</a> is Jumino Town's Newt [ᴛʜᴇ ᴍᴀᴢᴇ ʀᴜɴɴᴇʀ] <br>
+    <br>
+<a href="https://github.com/twhiddleston" rel="nofollow">@twhiddleston</a> is Jumino Town's Thomas Sharpe [ᴄʀɪᴍsᴏɴ ᴘᴇᴀᴋ] <br>
+    <br>
+<a href="https://github.com/literallyharkness" rel="nofollow">@literallyharkness</a> is Jumino Town's Agatha Harkness [ᴍᴀʀᴠᴇʟ] <br>
+    <br>
+<a href="https://github.com/tamonsbside" rel="nofollow">@tamonsbside</a> is Jumino Town's Alexis Ness [ʙʟᴜᴇ ʟᴏᴄᴋ] <br>
 </p>
 <p align="center">
 <img src="https://file.garden/ZlryIogXzRtJW5Bu/Github/DivBottom.png" width="50%" height="100%"/><br>

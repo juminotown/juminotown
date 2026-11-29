@@ -84,6 +84,40 @@ NO RESPONSE = CHARACTER IS ALREADY TAKEN <br>
 <a href="https://github.com/Cakehole-Cupcake" rel="nofollow">@Cakehole-Cupcake</a> is Jumino Town's Mr. Puzzles [sᴍɢ4] <br>
     <br>
 <a href="https://github.com/chIoroform" rel="nofollow">@chIoroform</a> is Jumino Town's Doctor Strange [ᴍᴀʀᴠᴇʟ] <br>
+    <br>
+<a href="https://github.com/princesevvy" rel="nofollow">@princesevvy</a> is Jumino Town's Severus Snape [ʜᴀʀʀʏ ᴘᴏᴛᴛᴇʀ] <br>
+    <br>
+<a href="https://github.com/tellthatmick" rel="nofollow">@tellthatmick</a> is Jumino Town's Timothy Wright [ᴍᴀʀʙʟᴇ ʜᴏʀɴᴇᴛs] <br>
+    <br>
+<a href="https://github.com/enkandikka" rel="nofollow">@enkandikka</a> is Jumino Town's Brian Thomas [ᴍᴀʀʙʟᴇ ʜᴏʀɴᴇᴛs] <br>
+    <br>
+<a href="https://github.com/Xylerrrr" rel="nofollow">@Xylerrrr</a> is Jumino Town's Sword [ᴘʜɪɢʜᴛɪɴɢ!] <br>
+    <br>
+<a href="https://github.com/yubelsrevenge" rel="nofollow">@yubelsrevenge</a> is Jumino Town's Judai Yuki [ʏᴜɢɪᴏʜ ɢx] <br>
+    <br>
+<a href="https://github.com/sanguinesilence" rel="nofollow">@sanguinesilence</a> is Jumino Town's Blot [ᴅᴀɴᴅʏ's ᴡᴏʀʟᴅ] <br>
+    <br>
+<a href="https://github.com/naturalharmoniaa" rel="nofollow">@naturalharmoniaa</a> is Jumino Town's N [ᴘᴏᴋéᴍᴏɴ] <br>
+    <br>
+<a href="https://github.com/r0wlys" rel="nofollow">@r0wlys</a> is Jumino Town's Bucky Barnes [ᴍᴀʀᴠᴇʟ] <br>
+    <br>
+<a href="https://github.com/mortisfication" rel="nofollow">@mortisfication</a> is Jumino Town's Chris Redfield [ʀᴇsɪᴅᴇɴᴛ ᴇᴠɪʟ] <br>
+    <br>
+<a href="https://github.com/XNPXO" rel="nofollow">@XNPXO</a> is Jumino Town's Pantalone [ɢᴇɴsʜɪɴ ɪᴍᴘᴀᴄᴛ] <br>
+    <br>
+<a href="https://github.com/Xenophania" rel="nofollow">@Xenophania</a> is Jumino Town's Xenophanes [sᴏɴɪᴄ.ᴇxᴇ] <br>
+    <br>
+<a href="https://github.com/DucksEatBreads" rel="nofollow">@DucksEatBreads</a> is Jumino Town's John Constantine [ᴅᴄ] <br>
+    <br>
+<a href="https://github.com/cashreggister" rel="nofollow">@cashreggister</a> is Jumino Town's Goomy [ᴘᴏᴋéᴍᴏɴ] <br>
+    <br>
+<a href="https://github.com/KayleighJudas" rel="nofollow">@KayleighJudas</a> is Jumino Town's Machine Herald [ʟᴇᴀɢᴜᴇ ᴏғ ʟᴇɢᴇɴᴅs] <br>
+    <br>
+<a href="https://github.com/T0R4X" rel="nofollow">@T0R4X</a> is Jumino Town's Medic [ᴛᴇᴀᴍ ғᴏʀᴛʀᴇss 2] <br>
+    <br>
+<a href="https://github.com/SONNELLINOENTHUSIAST" rel="nofollow">@SONNELLINOENTHUSIAST</a> is Jumino Town's Mafioso [ғᴏʀsᴀᴋᴇɴ] <br>
+    <br>
+<a href="https://github.com/panacealove" rel="nofollow">@panacealove</a> is Jumino Town's Parrotx2 [ᴜɴsᴛᴀʙʟᴇ ᴜɴɪᴠᴇʀsᴇ / ᴍᴄʏᴛ] <br>
 </p>
 <p align="center">
 <img src="https://file.garden/ZlryIogXzRtJW5Bu/Github/DivBottom.png" width="50%" height="100%"/><br>

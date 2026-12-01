@@ -123,8 +123,6 @@ NO RESPONSE = CHARACTER IS ALREADY TAKEN <br>
     <br>
 <a href="https://github.com/theultimatekohamster" rel="nofollow">@theultimatekohamster</a> is Jumino Town's ITrapped [ʀᴏʙʟᴏx] <br>
     <br>
-<a href="https://github.com/R3QUI3MSINN3R" rel="nofollow">@R3QUI3MSINN3R</a> is Jumino Town's ITrapped [ʀᴏʙʟᴏx] <br>
-    <br>
 <a href="https://github.com/R3QUI3MSINN3R" rel="nofollow">@R3QUI3MSINN3R</a> is Jumino Town's Pizza Guy [ᴘɪᴢᴢᴀ ɢᴀᴍᴇ ʙᴇᴛᴀ] <br>
     <br>
 <a href="https://github.com/D3V0TION" rel="nofollow">@D3V0TION</a> is Jumino Town's Two Time [ғᴏʀsᴀᴋᴇɴ] <br>

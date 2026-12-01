@@ -91,7 +91,7 @@ NO RESPONSE = CHARACTER IS ALREADY TAKEN <br>
     <br>
 <a href="https://github.com/enkandikka" rel="nofollow">@enkandikka</a> is Jumino Town's Brian Thomas [ᴍᴀʀʙʟᴇ ʜᴏʀɴᴇᴛs] <br>
     <br>
-<a href="https://github.com/Xylerrrr" rel="nofollow">@Xylerrrr</a> is Jumino Town's Sword [ᴘʜɪɢʜᴛɪɴɢ!] <br>
+<a href="https://github.com/BittersweetLetters" rel="nofollow">@BittersweetLetters</a> is Jumino Town's Sword [ᴘʜɪɢʜᴛɪɴɢ!] <br>
     <br>
 <a href="https://github.com/yubelsrevenge" rel="nofollow">@yubelsrevenge</a> is Jumino Town's Judai Yuki [ʏᴜɢɪᴏʜ ɢx] <br>
     <br>
@@ -118,6 +118,37 @@ NO RESPONSE = CHARACTER IS ALREADY TAKEN <br>
 <a href="https://github.com/SONNELLINOENTHUSIAST" rel="nofollow">@SONNELLINOENTHUSIAST</a> is Jumino Town's Mafioso [ғᴏʀsᴀᴋᴇɴ] <br>
     <br>
 <a href="https://github.com/panacealove" rel="nofollow">@panacealove</a> is Jumino Town's Parrotx2 [ᴜɴsᴛᴀʙʟᴇ ᴜɴɪᴠᴇʀsᴇ / ᴍᴄʏᴛ] <br>
+    <br>
+<a href="https://github.com/Cindercrestsglory" rel="nofollow">@Cindercrestsglory</a> is Jumino Town's Ashswagg [ǫsᴍᴘ / ᴍᴄʏᴛ] <br>
+    <br>
+<a href="https://github.com/theultimatekohamster" rel="nofollow">@theultimatekohamster</a> is Jumino Town's ITrapped [ʀᴏʙʟᴏx] <br>
+    <br>
+<a href="https://github.com/R3QUI3MSINN3R" rel="nofollow">@R3QUI3MSINN3R</a> is Jumino Town's ITrapped [ʀᴏʙʟᴏx] <br>
+    <br>
+<a href="https://github.com/R3QUI3MSINN3R" rel="nofollow">@R3QUI3MSINN3R</a> is Jumino Town's Pizza Guy [ᴘɪᴢᴢᴀ ɢᴀᴍᴇ ʙᴇᴛᴀ] <br>
+    <br>
+<a href="https://github.com/D3V0TION" rel="nofollow">@D3V0TION</a> is Jumino Town's Two Time [ғᴏʀsᴀᴋᴇɴ] <br>
+    <br>
+<a href="https://github.com/crazybloxer" rel="nofollow">@crazybloxer</a> is Jumino Town's Crazyblox [ғʟᴏᴏᴅ ᴇsᴄᴀᴘᴇ] <br>
+    <br>
+<a href="https://github.com/jeverus" rel="nofollow">@jeverus</a> is Jumino Town's Slasher [ғᴏʀsᴀᴋᴇɴ] <br>
+    <br>
+<a href="https://github.com/solomonsassistant" rel="nofollow">@solomonsassistant</a> is Jumino Town's Soloman [ᴏʙᴇʏ ᴍᴇ] <br>
+    <br>
+<a href="https://github.com/AppleBurst" rel="nofollow">@AppleBurst</a> is Jumino Town's AndreW2002 [ᴄᴏʟʟɪɴʟᴏᴄᴋ16 ᴄᴏɴᴛɪɴᴜɪᴛʏ] <br>
+    <br>
+<a href="https://github.com/Ajolotee10" rel="nofollow">@Ajolotee10</a> is Jumino Town's Archie/Protagonist [ᴀᴜᴛʜᴏʀ's ᴘʀᴏᴛᴀɢᴏɴɪsᴛ] <br>
+    <br>
+<a href="https://github.com/disorderlyfashion" rel="nofollow">@disorderlyfashion</a> is Jumino Town's Squirrelflight [ᴡᴀʀʀɪᴏʀ ᴄᴀᴛs] <br>
+    <br>
+<a href="https://github.com/DYNAMIC-OPERATIVE-MOTHERBOARD" rel="nofollow">@DYNAMIC-OPERATIVE-MOTHERBOARD</a> is Jumino Town's itzskeetxd662 [ɪᴛᴢsᴋᴇᴇᴛ_ᴘʟᴀʏᴢ ᴀʀɢ] <br>
+    <br>
+<a href="https://github.com/dollachyreiss" rel="nofollow">@dollachyreiss</a> is Jumino Town's Moka [ɪʟʟɪᴛ] <br>
+    <br>
+<a href="https://github.com/chromisawakening" rel="nofollow">@chromisawakening</a> is Jumino Town's Chrom [ғɪʀᴇ ᴇᴍʙʟᴇᴍ ᴀᴡᴀᴋᴇɴɪɴɢ] <br>
+    <br>
+<a href="https://github.com/dr-vanta" rel="nofollow">@dr-vanta</a> is Jumino Town's Dr Vanta [ʟᴏᴏᴍɪᴀɴ ʟᴇɢᴀᴄʏ] <br>
+
 </p>
 <p align="center">
 <img src="https://file.garden/ZlryIogXzRtJW5Bu/Github/DivBottom.png" width="50%" height="100%"/><br>

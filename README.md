@@ -45,7 +45,7 @@ NO RESPONSE = CHARACTER IS ALREADY TAKEN <br>
     <br>
 <a href="https://github.com/antoneIIi" rel="nofollow">@antoneIIi</a> is Jumino Town's Kimi Antonelli [ғᴏʀᴍᴜʟᴀ 1] <br>
     <br>
-<a href="https://github.com/Cakeholecaller" rel="nofollow">@Cakeholecaller</a> is Jumino Town's Mr. Wpnz [sᴍɢ4] <br>
+<a href="https://github.com/MxPuzzles" rel="nofollow">@MxPuzzles</a> is Jumino Town's Mr. Wpnz [sᴍɢ4] <br>
     <br>
 <a href="https://github.com/webbedinrot" rel="nofollow">@webbedinrot</a> is Jumino Town's Tony Stark [ᴍᴀʀᴠᴇʟ] <br>
     <br>
@@ -146,7 +146,23 @@ NO RESPONSE = CHARACTER IS ALREADY TAKEN <br>
 <a href="https://github.com/chromisawakening" rel="nofollow">@chromisawakening</a> is Jumino Town's Chrom [ғɪʀᴇ ᴇᴍʙʟᴇᴍ ᴀᴡᴀᴋᴇɴɪɴɢ] <br>
     <br>
 <a href="https://github.com/dr-vanta" rel="nofollow">@dr-vanta</a> is Jumino Town's Dr Vanta [ʟᴏᴏᴍɪᴀɴ ʟᴇɢᴀᴄʏ] <br>
+    <br>
+<a href="https://github.com/UNLEASH-NOLI" rel="nofollow">@UNLEASH-NOLI</a> is Jumino Town's Noli [ʀᴏʙʟᴏx] <br>
+    <br>
+<a href="https://github.com/MissingTextuer" rel="nofollow">@MissingTextuer</a> is Jumino Town's Fangsworth [Rᴇɢʀᴇᴛᴇᴠᴀᴛᴏʀ] <br>
+    <br>
+<a href="https://github.com/lcorp-wingfounder" rel="nofollow">@lcorp-wingfounder</a> is Jumino Town's Ayin [Lᴏʙᴏᴛᴏᴍʏ Cᴏʀᴘᴏʀᴀᴛɪᴏɴ] <br>
+    <br>
+<a href="https://github.com/princezammies" rel="nofollow">@princezammies</a> is Jumino Town's Monkey D. Luffy [ᴏɴᴇ ᴘɪᴇᴄᴇ] <br>
+    <br>
+<a href="https://github.com/Heart0fGold" rel="nofollow">@Heart0fGold</a> is Jumino Town's Michel Ney [Nᴀᴘᴏʟᴇᴏɴɪᴄ Wᴀʀs] <br>
+    <br>
+<a href="https://github.com/Ham-milton" rel="nofollow">@Ham-milton</a> is Jumino Town's Jean Lannes [Nᴀᴘᴏʟᴇᴏɴɪᴄ Wᴀʀs] <br>
+    <br>
+<a href="https://github.com/NocturnalWhisper" rel="nofollow">@NocturnalWhisper</a> is Jumino Town's Skid's Dad [sᴘᴏᴏᴋʏ ᴍᴏɴᴛʜ] <br>
 
+
+  
 </p>
 <p align="center">
 <img src="https://file.garden/ZlryIogXzRtJW5Bu/Github/DivBottom.png" width="50%" height="100%"/><br>

@@ -9,7 +9,7 @@
   ˙.🧃 ⸝⸝⸝˚ "Welcome To Jumino Town" . ˚☘️ <br>
 ︶︶︶︶︶︶︶︶︶︶︶︶︶︶︶︶︶︶<br>
   🍎 ⸝⸝⸝•˙┆Nominate yourself and/or others using the  <a href="https://jumino.atabook.org" rel="nofollow">新book</a>┆ּ ֶָ֢.🍏˚ <br> 
-.ᐟ.ᐟ˙•˚🐛 Last Updated: December 4th, 2026 ˚•🍒 
+.ᐟ.ᐟ˙•˚🐛 Last Updated: December 8th, 2026 ˚•🍒 
   </p>
   <p align="center">
 •˚.🥧 ⸝⸝ NOTES 🍎܀ <br>

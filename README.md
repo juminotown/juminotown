@@ -160,6 +160,26 @@ NO RESPONSE = CHARACTER IS ALREADY TAKEN <br>
 <a href="https://github.com/Ham-milton" rel="nofollow">@Ham-milton</a> is Jumino Town's Jean Lannes [Nᴀᴘᴏʟᴇᴏɴɪᴄ Wᴀʀs] <br>
     <br>
 <a href="https://github.com/NocturnalWhisper" rel="nofollow">@NocturnalWhisper</a> is Jumino Town's Skid's Dad [sᴘᴏᴏᴋʏ ᴍᴏɴᴛʜ] <br>
+    <br>
+<a href="https://github.com/sa9arata" rel="nofollow">@sa9arata</a> is Jumino Town's Saparata [ᴍʏᴄᴛ] <br>
+    <br>
+<a href="https://github.com/fukounagirl" rel="nofollow">@fukounagirl</a> is Jumino Town's Kaveh [ɢᴇɴsʜɪɴ ɪᴍᴘᴀᴄᴛ] <br>
+    <br>
+<a href="https://github.com/suguruberry" rel="nofollow">@suguruberry</a> is Jumino Town's Batman [ᴅᴄ] <br>
+    <br>
+<a href="https://github.com/bruhflovski" rel="nofollow">@bruhflovski</a> is Jumino Town's Stan Marsh [sᴏᴜᴛʜ ᴘᴀʀᴋ] <br>
+    <br>
+<a href="https://github.com/bannysuperman" rel="nofollow">@bannysuperman</a> is Jumino Town's Superman [ᴅᴄ] <br>
+    <br>
+<a href="https://github.com/GET-HAXX3D" rel="nofollow">@GET-HAXX3D</a> is Jumino Town's 007n7 [ʀᴏʙʟᴏx] <br>
+    <br>
+<a href="https://github.com/fou11egacy" rel="nofollow">@fou11egacy</a> is Jumino Town's Childe [ɢᴇɴsʜɪɴ ɪᴍᴘᴀᴄᴛ] <br>
+    <br>
+<a href="https://github.com/lovelydrug" rel="nofollow">@lovelydrug</a> is Jumino Town's Sylus [ʟᴏᴠᴇ ᴀɴᴅ ᴅᴇᴇᴘsᴘᴀᴄᴇ] <br>
+    <br>
+<a href="https://github.com/Trickzterrr" rel="nofollow">@Trickzterrr</a> is Jumino Town's Nam-gyu [sǫᴜɪᴅ ɢᴀᴍᴇ] <br>
+
+
 
 
   
